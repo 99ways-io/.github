@@ -34,6 +34,20 @@ keep learning, especially when the variant loses
 <table>
   <tr>
     <td width="34%" valign="top">
+      <samp>NEW / OSS</samp>
+      <br><br>
+      <strong><a href="https://99trace.com">99Trace</a></strong>
+      <br>
+      <sub><a href="https://github.com/99ways-io/99trace-woocommerce-posthog">99trace-woocommerce-posthog</a></sub>
+    </td>
+    <td valign="top">
+      Every WooCommerce order in PostHog, exactly once, on the visitor who placed it. The shop's server sends purchases, refunds and cancellations, so payment redirects, in-app browsers and ad blockers no longer lose orders, and posthog-js and the server share one visitor ID.
+      <br><br>
+      <samp>PHP · GPL-2.0-or-later · WordPress plugin for WooCommerce</samp>
+    </td>
+  </tr>
+  <tr>
+    <td width="34%" valign="top">
       <samp>ACTIVE / OSS</samp>
       <br><br>
       <strong><a href="https://github.com/99ways-io/posthog-page-experiments">posthog-page-experiments</a></strong>
