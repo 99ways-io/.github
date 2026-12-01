@@ -29,7 +29,7 @@ test the assumption that matters
 keep learning, especially when the variant loses
 ```
 
-### `~/open-source`
+### `~/tools`
 
 <table>
   <tr>
@@ -48,14 +48,14 @@ keep learning, especially when the variant loses
   </tr>
   <tr>
     <td width="34%" valign="top">
-      <samp>ACTIVE / OSS</samp>
+      <samp>ACTIVE / FREE</samp>
       <br><br>
       <strong><a href="https://github.com/99ways-io/posthog-page-experiments">posthog-page-experiments</a></strong>
     </td>
     <td valign="top">
       Code-first page experiments for PostHog. Handles eligibility before exposure, variant application, URL QA overrides, and safe fallbacks while PostHog keeps assignment and analysis.
       <br><br>
-      <samp>TypeScript · MIT · browser-side experimentation</samp>
+      <samp>TypeScript · PolyForm Shield 1.0.0 · browser-side experimentation</samp>
     </td>
   </tr>
 </table>
