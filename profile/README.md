@@ -41,7 +41,7 @@ keep learning, especially when the variant loses
       <sub><a href="https://github.com/99ways-io/99trace-woocommerce-posthog">99trace-woocommerce-posthog</a></sub>
     </td>
     <td valign="top">
-      Every WooCommerce order in PostHog, exactly once, on the visitor who placed it. The shop's server sends purchases, refunds and cancellations, so payment redirects, in-app browsers and ad blockers no longer lose orders, and posthog-js and the server share one visitor ID.
+      Every WooCommerce event in PostHog. Orders, refunds, carts and checkouts. The shop's server sends each paid order exactly once, on the visitor who placed it, so payment redirects, in-app browsers and ad blockers no longer lose orders, and posthog-js and the server share one visitor ID. <a href="https://wordpress.org/plugins/99trace-integration-with-posthog-for-woocommerce/">Install from WordPress.org</a>.
       <br><br>
       <samp>PHP · GPL-2.0-or-later · WordPress plugin for WooCommerce</samp>
     </td>
